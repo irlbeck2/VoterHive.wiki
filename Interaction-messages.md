@@ -9,9 +9,9 @@
 
 **Registered?**
 "Ask _firstName_ if they're registered to vote in _votingState_. If you're not registered, you can't vote!" 
-**Text:** "Which state do you want to vote in?" "Are you registered to vote in _votingState_?" "You can register to vote here: _registrationLink_" "You can check to see if you're registered here: _checkRegistrationLink_"
+**Texts:** "Which state do you want to vote in?" "Are you registered to vote in _votingState_?" "You can register to vote here: _registrationLink_" "You can check to see if you're registered here: _checkRegistrationLink_"
 
 
 **Voted?**
 "Has _firstName_ turned in their early ballot? Make sure they cast their ballot on time!"
-**Text:** "You can check your early ballot status here: _checkEarlyBallotLink_" "You can request your early ballot here: _requestEarlyBallotLink_" "You can check to see if you're on the early voting list here: _checkEarlyVotingListLink_"
+**Texts:** "You can check your early ballot status here: _checkEarlyBallotLink_" "You can request your early ballot here: _requestEarlyBallotLink_" "You can check to see if you're on the early voting list here: _checkEarlyVotingListLink_"
